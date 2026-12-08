@@ -22,7 +22,7 @@
     "yargs-parser": "^22.0.0"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "^0.4.11",
+    "@sequencemedia/eslint-config-standard": "^0.4.12",
     "@types/fs-extra": "^11.0.4",
     "@types/node": "^26.6.11",
     "@types/yargs-parser": "^21.0.3",
